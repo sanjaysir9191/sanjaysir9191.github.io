@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sanjay Gupta — Freelance DevOps &amp; Cloud Engineer</title>
-  <meta name="description" content="Freelance DevOps &amp; Cloud Engineer specializing in AWS, Linux VPS, Docker, Terraform, CI/CD, cross-platform website migrations, domain booking/transfers, DNS/SSL automation, and WordPress/Laravel/Next.js server support." />
+  <title>Sanjay Gupta â€” Freelance DevOps &amp; Cloud Engineer</title>
+  <meta name="description" content="Freelance DevOps for web agencies and small teams. Linux VPS deployments, WordPress and PHP hosting migrations, Nginx, DNS, HTTPS, and GitHub Actions." />
   <meta name="author" content="Sanjay Gupta" />
   <meta name="theme-color" content="#0b0f19" />
   <link rel="canonical" href="https://sanjaysir9191.github.io/" />
@@ -12,13 +12,13 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://sanjaysir9191.github.io/" />
-  <meta property="og:title" content="Sanjay Gupta — Freelance DevOps &amp; Cloud Engineer" />
-  <meta property="og:description" content="Cross-platform website migrations (any tech stack), domain booking/transfer, AWS/Linux VPS, Docker, Terraform, CI/CD, and Wildcard DNS/SSL support worldwide." />
+  <meta property="og:title" content="Sanjay Gupta â€” Freelance DevOps &amp; Cloud Engineer" />
+  <meta property="og:description" content="Deploy one web app on a Linux VPS, move a WordPress site to new hosting, or fix DNS and HTTPS. Fixed quotes for clearly scoped work." />
   <meta property="og:site_name" content="Sanjay Gupta Portfolio" />
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Sanjay Gupta — Freelance DevOps &amp; Cloud Engineer" />
-  <meta name="twitter:description" content="Reliable DevOps, Cloud &amp; Server Support for growing agencies and businesses. 220+ websites &amp; 500+ domains managed." />
+  <meta name="twitter:title" content="Sanjay Gupta â€” Freelance DevOps &amp; Cloud Engineer" />
+  <meta name="twitter:description" content="Linux VPS deployments, hosting migrations, DNS and HTTPS fixes, and GitHub Actions for agencies and small teams." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -70,7 +70,7 @@
       display: none; flex-direction: column; gap: 12px; padding: 14px 24px 20px;
       border-top: 1px solid var(--border); background: rgba(11, 15, 25, 0.96);
     }
-    .mobile-menu.open { display: flex; }
+    .mobile-menu.open { display: none; }
     .mobile-menu a { color: var(--muted); font-size: 0.95rem; font-weight: 500; }
     .mobile-menu a:hover { color: var(--text); }
     .btn {
@@ -83,11 +83,6 @@
     .btn-secondary { background: var(--bg-card); border-color: var(--border); color: var(--text); }
     .btn-secondary:hover { background: var(--bg-card-hover); border-color: #374151; }
     .hero { padding: 80px 0 56px; }
-    .badge {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
-      background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.3);
-      color: var(--green); font-size: 0.85rem; font-weight: 600; margin-bottom: 20px;
-    }
     .hero h1 { font-size: clamp(2.1rem, 5vw, 3.5rem); font-weight: 800; line-height: 1.12; letter-spacing: -0.03em; max-width: 820px; margin-bottom: 20px; }
     .gradient-text { background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .hero p { color: var(--muted); font-size: 1.08rem; max-width: 680px; margin-bottom: 30px; }
@@ -96,13 +91,18 @@
     .stat-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
     .stat-num { font-size: 1.9rem; font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }
     .stat-label { font-size: 0.88rem; color: var(--muted); margin-top: 2px; }
-    section { padding: 60px 0; }
+    section { padding: 60px 0; scroll-margin-top: 68px; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn, .card { transition: none; }
+    }
     .section-head { margin-bottom: 34px; }
     .section-tag { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px; }
     .section-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
     .section-head p { color: var(--muted); max-width: 640px; }
-    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 20px; }
     .card {
       background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 26px; transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
@@ -118,7 +118,7 @@
     .card h3 { font-size: 1.12rem; font-weight: 700; letter-spacing: -0.01em; }
     .card p { color: var(--muted); font-size: 0.94rem; }
     .card ul { list-style: none; display: flex; flex-direction: column; gap: 8px; color: #d1d5db; font-size: 0.92rem; }
-    .card ul li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+    .card ul li::before { content: "âœ“ "; color: var(--green); font-weight: 700; }
     .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
     .tag { font-size: 0.78rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: #1e293b; color: #cbd5e1; border: 1px solid #334155; }
     .project-links { display: flex; gap: 14px; margin-top: 6px; font-size: 0.88rem; font-weight: 600; }
@@ -146,7 +146,7 @@
     }
     details.faq-item summary::-webkit-details-marker { display: none; }
     details.faq-item summary::after { content: "+"; color: var(--accent); font-size: 1.25rem; font-weight: 700; }
-    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item[open] summary::after { content: "âˆ’"; }
     details.faq-item p { color: var(--muted); font-size: 0.93rem; margin-top: 10px; }
     .cta-box {
       background: linear-gradient(135deg, rgba(56, 189, 248, 0.12), rgba(129, 140, 248, 0.12));
@@ -163,6 +163,8 @@
     .footer-links a:hover { color: var(--text); }
     @media (max-width: 760px) {
       .nav-links { display: none; }
+      .mobile-menu.open { display: flex; }
+      .nav-right > .btn { display: none; }
       .menu-btn { display: inline-flex; }
       .hero { padding: 52px 0 36px; }
       .cta-box { padding: 32px 20px; }
@@ -184,34 +186,33 @@
       </nav>
       <div class="nav-right">
         <a href="#contact" class="btn btn-primary">Hire Me</a>
-        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation menu" aria-controls="mobileMenu" aria-expanded="false">â˜°</button>
       </div>
     </div>
-    <div class="mobile-menu" id="mobileMenu">
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#engagement">Engagement</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-    </div>
+    </nav>
   </header>
   <main>
     <section class="hero">
       <div class="container">
-        <div class="badge">● Available for Freelance &amp; Agency Partnerships</div>
-        <h1>Reliable <span class="gradient-text">DevOps, Cloud &amp; Server Support</span> for Growing Agencies &amp; Teams</h1>
-        <p>I'm <strong>Sanjay Gupta</strong>, a DevOps &amp; Cloud Engineer based in India working remotely worldwide. I help agencies and businesses deploy, secure, automate, and maintain production servers, CI/CD pipelines, WordPress/Laravel/Next.js apps, DNS, and SSL/TLS infrastructure.</p>
+        <h1><span class="gradient-text">Linux VPS deployments</span> and website migrations</h1>
+        <p>I'm <strong>Sanjay Gupta</strong>, a freelance DevOps engineer in Dehradun, India. I help web agencies and small teams deploy an app on their existing VPS, move WordPress or PHP sites between hosts, and fix Nginx, DNS, and HTTPS issues.</p>
         <div class="hero-actions">
-          <a href="mailto:sanjaysir919191@gmail.com?subject=Freelance%20DevOps%20%2F%20Server%20Support%20Inquiry" class="btn btn-primary">Email Me Directly</a>
-          <a href="https://wa.me/918565048179" target="_blank" rel="noopener" class="btn btn-secondary">Chat on WhatsApp</a>
+          <a href="#contact" class="btn btn-primary">Request a Project Quote</a>
+          <a href="https://www.freelancer.com/u/sanjaysirg" target="_blank" rel="noopener" class="btn btn-secondary">View Freelancer Profile</a>
           <a href="#projects" class="btn btn-secondary">View Projects</a>
         </div>
         <div class="stats">
           <div class="stat-card"><div class="stat-num">2+ yrs</div><div class="stat-label">Production DevOps &amp; Cloud Experience</div></div>
           <div class="stat-card"><div class="stat-num">220+</div><div class="stat-label">Websites Hosted &amp; Maintained</div></div>
           <div class="stat-card"><div class="stat-num">500+</div><div class="stat-label">Domains, DNS &amp; SSL Operations</div></div>
-          <div class="stat-card"><div class="stat-num">Remote</div><div class="stat-label">Serving Global Clients (US / UK / EU / AU)</div></div>
+          <div class="stat-card"><div class="stat-num">Remote</div><div class="stat-label">Based in India Â· Remote collaboration</div></div>
         </div>
       </div>
     </section>
@@ -224,37 +225,37 @@
         </div>
         <div class="grid-3">
           <div class="card">
-            <div class="icon-box">☁️</div>
+            <div class="icon-box">â˜ï¸</div>
             <h3>Cloud &amp; Linux VPS Management</h3>
-            <p>End-to-end provisioning, hardening, backups, firewalls, migrations, and performance tuning on AWS, Azure, GCP, DigitalOcean, Hostinger, and GoDaddy.</p>
+            <p>Deploy one app on your existing Linux VPS, connect its domain with Nginx and HTTPS, and verify the live URL before handover.</p>
             <div class="tags"><span class="tag">AWS</span><span class="tag">Ubuntu/AlmaLinux</span><span class="tag">Nginx</span><span class="tag">Apache</span></div>
           </div>
           <div class="card">
-            <div class="icon-box">⚙️</div>
+            <div class="icon-box">âš™ï¸</div>
             <h3>CI/CD, Docker &amp; Kubernetes</h3>
-            <p>Automated build and zero-downtime deployment pipelines using GitHub Actions, Jenkins, CircleCI, Terraform, Docker, Docker Compose, Amazon EKS, and Helm.</p>
+            <p>Set up repeatable builds and releases with GitHub Actions, Jenkins, or Docker Compose. Agree on a health check and document how to roll back.</p>
             <div class="tags"><span class="tag">GitHub Actions</span><span class="tag">Terraform</span><span class="tag">Docker</span><span class="tag">EKS/Helm</span></div>
           </div>
           <div class="card">
-            <div class="icon-box">🚀</div>
+            <div class="icon-box">ðŸš€</div>
             <h3>Agency Web App Deployments</h3>
             <p>Production deployment, staging setup, reverse proxy routing, and ongoing maintenance for WordPress, WooCommerce, Laravel, PHP, Node.js, Next.js, and React.</p>
             <div class="tags"><span class="tag">WordPress</span><span class="tag">Laravel</span><span class="tag">Next.js</span><span class="tag">Node.js</span></div>
           </div>
           <div class="card">
-            <div class="icon-box">🔄</div>
-            <h3>Website &amp; Platform Migration (Any Tech Stack)</h3>
-            <p>Zero- or minimal-downtime migration of portfolios, business sites, and web apps built on any technology—WordPress, Laravel, PHP, Node.js, Next.js, React, Python, or Java—between cPanel, Hostinger, GoDaddy, AWS, Azure, GCP, and DigitalOcean.</p>
-            <div class="tags"><span class="tag">Platform Switch</span><span class="tag">Any Tech Stack</span><span class="tag">Zero Downtime</span><span class="tag">DB &amp; Files</span></div>
+            <div class="icon-box">ðŸ”„</div>
+            <h3>WordPress &amp; Web App Migrations</h3>
+            <p>Back up the site and database, restore and test on the new host, then switch DNS in an agreed cutover window. Keep the old environment available for rollback.</p>
+            <div class="tags"><span class="tag">WordPress</span><span class="tag">PHP</span><span class="tag">Backup &amp; Restore</span><span class="tag">DNS Cutover</span></div>
           </div>
           <div class="card">
-            <div class="icon-box">🌐</div>
+            <div class="icon-box">ðŸŒ</div>
             <h3>Domain Booking, Transfer &amp; DNS</h3>
             <p>New domain registration/booking, registrar-to-registrar transfers, nameserver setup, wildcard DNS, automated Let's Encrypt SSL/TLS renewal, and business email routing (Postfix/Dovecot, MX, SPF, DKIM, DMARC).</p>
             <div class="tags"><span class="tag">Domain Booking</span><span class="tag">Domain Transfer</span><span class="tag">Route 53</span><span class="tag">Wildcard SSL</span></div>
           </div>
           <div class="card">
-            <div class="icon-box">📊</div>
+            <div class="icon-box">ðŸ“Š</div>
             <h3>Monitoring, Security &amp; Troubleshooting</h3>
             <p>Server health dashboards, uptime alerts, log analysis, firewall hardening, backups, and rapid incident recovery using Prometheus, Grafana, Node Exporter, and PM2.</p>
             <div class="tags"><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">PM2</span><span class="tag">Log Analysis</span></div>
@@ -267,48 +268,48 @@
         <div class="section-head">
           <div class="section-tag">Featured Projects</div>
           <h2>Selected Work &amp; Open-Source Repos</h2>
-          <p>Real production infrastructure setups and automation repositories available to review on GitHub.</p>
+          <p>Examples of production hosting and infrastructure automation, with links to the live platform and public GitHub repositories.</p>
         </div>
         <div class="grid-2">
           <div class="card">
             <h3>Multi-Tenant Wildcard Domain Platform</h3>
-            <p>Set up a Linux VPS end-to-end with Nginx reverse proxy, wildcard DNS, and automated Let's Encrypt wildcard SSL/TLS routing every tenant subdomain on <code>*.enquiry.website</code> with zero manual server changes.</p>
+            <p>Set up a Linux VPS end-to-end with Nginx reverse proxy, wildcard DNS, and automated Let's Encrypt wildcard SSL/TLS routing every tenant subdomain on <code>*.enquiry.website</code> without editing Nginx for each new tenant.</p>
             <div class="tags"><span class="tag">Linux VPS</span><span class="tag">Nginx</span><span class="tag">Wildcard DNS</span><span class="tag">Let's Encrypt</span></div>
-            <div class="project-links"><a href="https://enquiry.website" target="_blank" rel="noopener">Live Platform ↗</a></div>
+            <div class="project-links"><a href="https://enquiry.website" target="_blank" rel="noopener">Live Platform â†—</a></div>
           </div>
           <div class="card">
             <h3>Blue-Green Deployment System on AWS</h3>
             <p>Implemented a zero-downtime Blue-Green deployment architecture using AWS Application Load Balancer with a full CI/CD pipeline powered by Jenkins, Terraform, and Docker.</p>
             <div class="tags"><span class="tag">AWS ALB</span><span class="tag">Terraform</span><span class="tag">Jenkins</span><span class="tag">Docker</span></div>
-            <div class="project-links"><a href="https://github.com/sanjaysir9191/Blue-Green-Deployment-System" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+            <div class="project-links"><a href="https://github.com/sanjaysir9191/Blue-Green-Deployment-System" target="_blank" rel="noopener">GitHub Repo â†—</a></div>
           </div>
           <div class="card">
             <h3>Amazon EKS &amp; Kubernetes Infrastructure</h3>
             <p>Kubernetes cluster configuration and cloud-native deployment workflows on AWS EKS designed for scalable, resilient containerized workloads.</p>
             <div class="tags"><span class="tag">AWS EKS</span><span class="tag">Kubernetes</span><span class="tag">Helm</span></div>
-            <div class="project-links"><a href="https://github.com/sanjaysir9191/EKS" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+            <div class="project-links"><a href="https://github.com/sanjaysir9191/EKS" target="_blank" rel="noopener">GitHub Repo â†—</a></div>
           </div>
           <div class="card">
             <h3>Azure CI/CD for Static Web App</h3>
             <p>Automated build and deployment workflow for static web applications on Microsoft Azure using GitHub Actions for fast, repeatable releases.</p>
             <div class="tags"><span class="tag">Azure</span><span class="tag">GitHub Actions</span><span class="tag">CI/CD</span></div>
-            <div class="project-links"><a href="https://github.com/sanjaysir9191/static-web-app" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+            <div class="project-links"><a href="https://github.com/sanjaysir9191/static-web-app" target="_blank" rel="noopener">GitHub Repo â†—</a></div>
           </div>
           <div class="card">
             <h3>techeazy-devops (Infrastructure as Code)</h3>
             <p>Automated cloud infrastructure provisioning using Terraform (HCL) to standardize server setup and repeatable deployments.</p>
             <div class="tags"><span class="tag">Terraform</span><span class="tag">HCL</span><span class="tag">IaC</span></div>
-            <div class="project-links"><a href="https://github.com/sanjaysir9191/techeazy-devops" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+            <div class="project-links"><a href="https://github.com/sanjaysir9191/techeazy-devops" target="_blank" rel="noopener">GitHub Repo â†—</a></div>
           </div>
           <div class="card">
             <h3>Live Cricket Scorecard Dashboard</h3>
             <p>Web application for live cricket match updates with automated deployment pipelines powered by Terraform.</p>
             <div class="tags"><span class="tag">JavaScript</span><span class="tag">Terraform</span><span class="tag">Automation</span></div>
-            <div class="project-links"><a href="https://github.com/sanjaysir9191/cricket-dashboard" target="_blank" rel="noopener">GitHub Repo ↗</a></div>
+            <div class="project-links"><a href="https://github.com/sanjaysir9191/cricket-dashboard" target="_blank" rel="noopener">GitHub Repo â†—</a></div>
           </div>
         </div>
         <div class="section-cta">
-          <a href="https://github.com/sanjaysir9191?tab=repositories" target="_blank" rel="noopener" class="btn btn-secondary">View All Repositories on GitHub ↗</a>
+          <a href="https://github.com/sanjaysir9191?tab=repositories" target="_blank" rel="noopener" class="btn btn-secondary">View All Repositories on GitHub â†—</a>
         </div>
       </div>
     </section>
@@ -322,8 +323,8 @@
         <div class="timeline">
           <div class="card">
             <div class="exp-meta">
-              <div><div class="exp-role">DevOps Engineer</div><div class="exp-company">Pearl Organisation · Dehradun, Uttarakhand</div></div>
-              <div class="exp-date">June 2025 – Present</div>
+              <div><div class="exp-role">DevOps Engineer</div><div class="exp-company">Pearl Organisation Â· Dehradun, Uttarakhand</div></div>
+              <div class="exp-date">June 2025 â€“ Present</div>
             </div>
             <ul>
               <li>Manage Linux servers across AWS, GCP, Azure, Hostinger, and GoDaddy, hosting 220+ live websites.</li>
@@ -335,7 +336,7 @@
           <div class="card">
             <div class="exp-meta">
               <div><div class="exp-role">Cloud Engineer</div><div class="exp-company">Ultimate Itech Pvt. Ltd.</div></div>
-              <div class="exp-date">October 2024 – February 2025</div>
+              <div class="exp-date">October 2024 â€“ February 2025</div>
             </div>
             <ul>
               <li>Provisioned and managed Linux virtual machines for production and staging application hosting.</li>
@@ -345,8 +346,8 @@
           </div>
           <div class="card">
             <div class="exp-meta">
-              <div><div class="exp-role">Master of Computer Applications (MCA)</div><div class="exp-company">Graphic Era Deemed to be University · Dehradun</div></div>
-              <div class="exp-date">Aug 2023 – Jun 2025</div>
+              <div><div class="exp-role">Master of Computer Applications (MCA)</div><div class="exp-company">Graphic Era Deemed to be University Â· Dehradun</div></div>
+              <div class="exp-date">Aug 2023 â€“ Jun 2025</div>
             </div>
           </div>
         </div>
@@ -357,7 +358,7 @@
         <div class="section-head">
           <div class="section-tag">How We Work Together</div>
           <h2>Flexible Engagement Options</h2>
-          <p>Simple, transparent collaboration tailored to your project size—no long-term lock-ins required.</p>
+          <p>Simple, transparent collaboration tailored to your project sizeâ€”no long-term lock-ins required.</p>
         </div>
         <div class="grid-3">
           <div class="card">
@@ -378,7 +379,7 @@
               <li>End-to-end cloud &amp; server setup</li>
               <li>Automated GitHub Actions / Jenkins</li>
               <li>Docker &amp; SSL auto-renewal</li>
-              <li>Post-launch support included</li>
+              <li>Health check, handover &amp; rollback notes</li>
             </ul>
             <a href="mailto:sanjaysir919191@gmail.com?subject=Project%20Setup%20Inquiry" class="btn btn-primary" style="margin-top: 8px;">Start a Project</a>
           </div>
@@ -419,15 +420,15 @@
         <div class="faq-list">
           <details class="faq-item">
             <summary>Do you work as a white-label partner for agencies?</summary>
-            <p>Yes. I regularly collaborate behind the scenes with web development agencies to handle deployments, server migrations, DNS/SSL setups, and production maintenance under NDA if needed.</p>
+            <p>Yes. I can handle deployments, migrations, and DNS or HTTPS changes under your agencyâ€™s name. We can agree on an NDA where needed.</p>
           </details>
           <details class="faq-item">
-            <summary>Which time zones do you support and how fast do you reply?</summary>
-            <p>I am based in India (IST / UTC+5:30) and comfortably overlap with UK, EU, Australia, and US morning hours. I typically reply to project inquiries within a few hours.</p>
+            <summary>What time zone do you work in?</summary>
+            <p>Iâ€™m based in India (IST / UTC+5:30). We can agree on an overlap window for calls, handover, and production changes.</p>
           </details>
           <details class="faq-item">
-            <summary>Can you migrate any technology website from one platform to another?</summary>
-            <p>Yes. Whether your portfolio or web app is on WordPress, WooCommerce, Laravel, PHP, CodeIgniter, Node.js, Next.js, React, Python, Java, or static HTML, I handle complete file, database, environment, SSL, and DNS migration between shared hosting, cPanel, CyberPanel, Hostinger, GoDaddy, AWS, Azure, GCP, and DigitalOcean with minimal or zero downtime.</p>
+            <summary>How do you plan a website migration?</summary>
+            <p>I confirm the current and destination hosting, runtime and database first. I test the restored copy before DNS cutover and agree on how to handle any database writes during the move.</p>
           </details>
           <details class="faq-item">
             <summary>Can you help book a new domain or transfer an existing domain?</summary>
@@ -444,9 +445,9 @@
       <div class="container">
         <div class="cta-box">
           <h2>Let's Work Together</h2>
-          <p>Need a reliable DevOps/Cloud partner for deployments, server migrations, SSL/DNS fixes, or ongoing website infrastructure support? Send a quick message and I'll respond promptly.</p>
+          <p>Tell me what you need working, your app stack, your current or target host, and your deadline. Iâ€™ll confirm the scope and send a quote.</p>
           <div class="contact-grid">
-            <a href="mailto:sanjaysir919191@gmail.com?subject=Project%20Inquiry%20from%20Portfolio" class="btn btn-primary">Email: sanjaysir919191@gmail.com</a>
+            <a href="mailto:sanjaysir919191@gmail.com?subject=DevOps%20project%20inquiry&amp;body=What%20should%20be%20working%3F%0D%0AApp%20stack%3A%0D%0ACurrent%20host%20%2F%20target%20host%3A%0D%0ADeadline%3A%0D%0A" class="btn btn-primary">Email a Project Brief</a>
             <button type="button" class="btn btn-secondary" id="copyEmailBtn">Copy Email</button>
             <a href="https://wa.me/918565048179" target="_blank" rel="noopener" class="btn btn-secondary">WhatsApp: +91-8565048179</a>
             <a href="https://www.linkedin.com/in/sanjay-gupta8565" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
@@ -454,14 +455,14 @@
             <a href="https://hub.docker.com/u/sanjaysir01" target="_blank" rel="noopener" class="btn btn-secondary">Docker Hub</a>
           </div>
           <div class="copy-status" id="copyStatus" aria-live="polite"></div>
-          <div class="contact-meta">Dehradun, Uttarakhand, India · Remote Worldwide · Typical response within a few hours</div>
+          <div class="contact-meta">Dehradun, Uttarakhand, India Â· Remote work</div>
         </div>
       </div>
     </section>
   </main>
   <footer>
     <div class="container footer-inner">
-      <div>© 2026 Sanjay Gupta · DevOps &amp; Cloud Engineer</div>
+      <div>Â© 2026 Sanjay Gupta Â· DevOps &amp; Cloud Engineer</div>
       <div class="footer-links">
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
@@ -479,11 +480,16 @@
         const open = mobileMenu.classList.toggle('open');
         menuBtn.setAttribute('aria-expanded', String(open));
       });
-      mobileMenu.querySelectorAll('a').forEach(a => {
-        a.addEventListener('click', () => {
-          mobileMenu.classList.remove('open');
-          menuBtn.setAttribute('aria-expanded', 'false');
-        });
+      const closeMenu = () => {
+        mobileMenu.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      };
+      mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menuBtn.getAttribute('aria-expanded') === 'true') {
+          closeMenu();
+          menuBtn.focus();
+        }
       });
     }
     const copyBtn = document.getElementById('copyEmailBtn');
@@ -492,7 +498,7 @@
       copyBtn.addEventListener('click', async () => {
         try {
           await navigator.clipboard.writeText('sanjaysir919191@gmail.com');
-          copyStatus.textContent = '✓ Email copied to clipboard!';
+          copyStatus.textContent = 'âœ“ Email copied to clipboard!';
         } catch {
           copyStatus.textContent = 'Email: sanjaysir919191@gmail.com';
         }
